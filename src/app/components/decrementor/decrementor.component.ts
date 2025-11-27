@@ -25,6 +25,7 @@ export class DecrementorComponent implements OnInit {
    * just as has been done in the incrementor component.
    */
   emitDecrementEvent() {
+    this.countService.decrementNum();
     this.decrementEvent.emit();
   }
 }
