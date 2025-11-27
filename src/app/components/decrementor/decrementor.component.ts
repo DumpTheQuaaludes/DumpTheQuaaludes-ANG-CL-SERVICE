@@ -13,7 +13,7 @@ export class DecrementorComponent implements OnInit {
   /**
    * TODO: the CountService should be injected into this component as is done in the incrementor component.
    */
-  constructor() { }
+  constructor(private countService: CountService) { }
 
   ngOnInit(): void {
 
